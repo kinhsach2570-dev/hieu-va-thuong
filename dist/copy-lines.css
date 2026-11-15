@@ -1,0 +1,29 @@
+/* V13: shared grid rows make both writing baselines start at exactly the same Y.
+   The editor's content, HTML, caret and undo history are left intact. */
+#copyGrid{--copy-line-height:40px;--copy-font-size:21px;column-gap:24px;row-gap:0;align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#copyGrid>.copy-panel,#copyRich{display:contents}
+#copyGrid>.copy-panel:first-child>.copy-panel-head{grid-column:1;grid-row:1}
+#copyGrid>.copy-panel:last-child>.copy-panel-head{grid-column:2;grid-row:1}
+#copyGrid .copy-panel-head{border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;min-width:0;padding:18px 22px;background:#f0f2e9}
+#copyGrid .copy-panel-head h2{font-size:26px;margin:0}
+#copyGrid .copy-panel-head p{font-size:14px;line-height:1.8;margin:4px 0}
+#copyGrid .copy-guide-tools{grid-column:1;grid-row:2;background:#f4f5ed;border:1px solid var(--line);border-bottom:0;min-width:0}
+#copyGrid #copyRich>.rich-toolbar{grid-column:2;grid-row:2;position:static;min-width:0;border:1px solid var(--line);border-bottom:0;padding:10px;align-content:start;align-items:center;margin:0;background:#f0f2e9}
+#copyGrid #copyReference{grid-column:1;grid-row:3}
+#copyGrid #copyRich>.rich-content{grid-column:2;grid-row:3}
+#copyGrid #copyReference,#copyGrid #copyRich>.rich-content{box-sizing:border-box;width:100%;height:clamp(360px,60vh,680px);min-height:0;max-height:none;overflow:auto;scrollbar-gutter:stable;scroll-behavior:auto;padding:24px;border:1px solid var(--line);border-radius:0 0 8px 8px;font-family:'HVT Serif',serif;font-size:var(--copy-font-size);font-weight:400;line-height:var(--copy-line-height);letter-spacing:normal;text-align:left;white-space:normal;overflow-wrap:anywhere;background:#fffef9;tab-size:4}
+#copyGrid #copyRich>.rich-content{background:repeating-linear-gradient(#fffef9 0,#fffef9 39px,#dce2d5 40px);background-position:0 24px}
+#copyGrid .copy-reference-text{white-space:normal}
+#copyGrid .copy-aligned-line{min-height:var(--copy-line-height);line-height:var(--copy-line-height);margin:0;padding:0;border:0;white-space:pre-wrap;font:inherit}
+#copyGrid #copyRich>.rich-content :is(p,div,h2,h3,blockquote,ul,ol,li){font-size:inherit;line-height:inherit;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0;letter-spacing:normal}
+#copyGrid .copy-source mark.copy-guide-done{font-weight:400!important;text-shadow:.35px 0 currentColor,-.35px 0 currentColor;line-height:inherit}
+#copyGrid .copy-guide-status{margin:0;padding:8px 18px;border-bottom:0;line-height:1.8;font-size:14px}
+#copyGrid .copy-guide-follow{padding:10px 18px;background:transparent}
+#copyGrid .copy-guide-review{border-bottom:0;padding:7px 18px}
+#copyGrid .copy-source mark.copy-guide-review{padding:1px 0}
+#copyGrid.stacked{grid-template-columns:minmax(0,1fr);row-gap:24px}
+#copyGrid.stacked>.copy-panel,#copyGrid.stacked #copyRich{display:block}
+#copyGrid.stacked .copy-panel{border:0;background:transparent;overflow:visible}
+#copyGrid.stacked .copy-source,#copyGrid.stacked #copyRich>.rich-content{height:clamp(320px,45vh,560px)}
+@media(max-width:850px){#copyGrid{grid-template-columns:minmax(0,1fr);row-gap:24px}#copyGrid>.copy-panel,#copyGrid #copyRich{display:block}#copyGrid .copy-panel{border:0;background:transparent;overflow:visible}#copyGrid #copyReference,#copyGrid #copyRich>.rich-content{height:clamp(320px,45vh,560px)}}
+@media(max-width:580px){#copyGrid{--copy-font-size:20px}#copyGrid #copyReference,#copyGrid #copyRich>.rich-content{padding:20px 18px}#copyGrid #copyRich>.rich-content{background-position:0 20px}#copyGrid .copy-panel-head{padding:14px 18px}}
