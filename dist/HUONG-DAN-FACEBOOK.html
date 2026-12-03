@@ -1,0 +1,105 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kết nối Facebook · Hiểu và Thương</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="serene.css"><main style="max-width:1000px;margin:auto;padding:40px 24px"><a href="/admin">Về quản trị</a><h1>Kết nối fanpage Hiểu và Thương</h1><pre style="white-space:pre-wrap;font:inherit;line-height:1.9"># V14 — Tự đăng fanpage Facebook Hiểu và Thương
+
+Bản cập nhật cho webapp Kinh/Sách tại tutamhieuhanh.com, độc lập với Văn Các Lầu. Chưa kết nối hoặc đăng bài thật cho đến khi bạn điền thông tin và bật tính năng.
+
+## Kết quả
+- Mỗi Kinh/Sách/Video mới, trang Chương/Phẩm mới, tập/kỳ video mới và bài viết trang chủ vừa công khai được đưa vào hàng chờ.
+- Bài Facebook gồm tiêu đề + giới thiệu ngắn + tác giả + ảnh bìa nếu có + link mở đúng nội dung trên website. Không lấy nguyên văn phần thân Kinh hoặc bài viết để đăng.
+- Viết giới thiệu ở Description (Kinh/Sách/Video), Summary (bài trang chủ), Description (tập video). Chương/Phẩm dùng giới thiệu của Kinh/Sách cha. Nếu để trống, hệ thống dùng một câu mời đọc trung tính.
+- Lưu nháp và sửa/công khai lại cùng nội dung không đăng thêm bài. Xóa rồi tạo nội dung với ID mới được tính là nội dung mới.
+- Bật/tắt ở Admin &gt; Facebook. Mặc định TẮT. Không đăng hàng loạt dữ liệu cũ khi chạy SQL hoặc bật lần đầu.
+- Hiện lịch sử 50 bài gần nhất, xem trước, gửi thủ công bài chờ, thử lại bài Facebook từ chối và bỏ qua bài.
+
+## Bước 1 — Chuẩn bị fanpage và Meta App
+1. Đăng nhập tài khoản Facebook có quyền tạo nội dung trên fanpage Hiểu và Thương. Cần fanpage, không dùng trang cá nhân.
+2. Mở https://developers.facebook.com/apps/ và chọn Create App. Có thể dùng Meta App đang dùng cho Văn Các Lầu nếu app có đúng quyền với fanpage Hiểu và Thương; hoặc tạo app riêng cho Hiểu và Thương để dễ quản lý.
+3. Chọn use case quản lý Facebook Page / Pages API phù hợp trong giao diện Meta hiện tại. Đặt tên dễ nhận biết, ví dụ Hieu Va Thuong Publisher. Nếu Meta yêu cầu Business Portfolio hoặc xác minh, hoàn thành theo yêu cầu hiển thị của tài khoản.
+4. Bạn cần có vai trò admin/developer của Meta App và quyền tạo nội dung trên fanpage. Khi dùng cho người không có vai trò trong app, có thể cần Live mode, App Review/Advanced Access hoặc xác minh doanh nghiệp. Không giả định app Development đã sẵn sàng phục vụ người dùng ngoài vai trò.
+
+## Bước 2 — Lấy đúng Page ID và Page Access Token
+1. Mở https://developers.facebook.com/tools/explorer/ và chọn đúng Meta App.
+2. Trong Permissions, chọn pages_show_list, pages_manage_posts, pages_read_engagement theo tài liệu endpoint Page Feed/Photos. Tên quyền trong một số màn hình/tài liệu Meta có thể khác; nếu thiếu quyền hãy dùng cấu hình Pages use case của app, không chọn bừa quyền quảng cáo/tin nhắn.
+3. Generate Access Token, đồng ý đúng fanpage Hiểu và Thương.
+4. Với User token đã cấp quyền, chạy GET: me/accounts?fields=id,name,access_token,tasks
+5. Trong kết quả, tìm dòng name là Hiểu và Thương. Ghi lại id (Page ID) và access_token CỦA DÒNG FANPAGE ĐÓ. Hoặc chọn fanpage trong mục User or Page để nhận Page token. Không dùng App Token hay token của fanpage Văn Các Lầu.
+6. Mở https://developers.facebook.com/tools/debug/accesstoken/ để kiểm tra token và thời hạn. Token thử ngắn hạn cần thay trước khi chạy lâu dài. Có thể dùng quy trình long-lived token của Meta; token vẫn có thể bị thu hồi khi thay quyền/mật khẩu hoặc chính sách thay đổi. Không coi token là vĩnh viễn.
+7. Không dán Page token vào ChatGPT, GitHub, config.js, ảnh chụp hoặc code frontend. Chỉ dán trong Supabase Secrets. Website không cần Facebook App Secret hay token trong Cloudflare.
+
+## Bước 3 — Chạy SQL trong Supabase
+1. Mở dự án Supabase ĐANG DÙNG cho Hiểu và Thương (không phải dự án truyện).
+2. SQL Editor &gt; New query.
+3. Mở file supabase/upgrade-facebook.sql trong gói ZIP, copy toàn bộ, dán và Run.
+4. SQL tạo facebook_settings, facebook_outbox và trigger; tự đăng vẫn đang TẮT.
+5. Cần đã nâng cấp database đến V9. Nếu gặp relation home_posts/published_sections/video_episodes does not exist, hoàn thành migration V9 và các bản trước đó trước; đừng chạy schema cũ để thay toàn bộ dữ liệu.
+
+## Bước 4 — Tạo Edge Function (không cần CLI)
+1. Supabase &gt; Edge Functions &gt; Functions &gt; Deploy a new function &gt; Via Editor (tên nút có thể thay đổi).
+2. Đặt tên CHÍNH XÁC: facebook-publish
+3. Mở supabase/functions/facebook-publish/dashboard.ts bằng VS Code hoặc Notepad. Copy toàn bộ vào index.ts trên Supabase Editor. File này gộp sẵn, không cần import file khác.
+4. Deploy.
+5. Trong cấu hình riêng facebook-publish, tắt Verify JWT with legacy secret. Hàm tự xác thực phiên Supabase và quyền admin cho yêu cầu từ trang quản trị; webhook có secret riêng. Không tắt xác thực các hàm khác.
+6. Nếu dùng CLI: deploy thư mục facebook-publish và supabase/config.toml trong gói; không dùng riêng index.ts mà thiếu handler.mjs.
+
+## Bước 5 — Điền Supabase &gt; Edge Functions &gt; Secrets
+Thêm từng Name/Value rồi Save:
+
+| Name | Value |
+|---|---|
+| FACEBOOK_PAGE_ID | Dãy số ID của fanpage Hiểu và Thương |
+| FACEBOOK_PAGE_ACCESS_TOKEN | Page Access Token của đúng fanpage |
+| FACEBOOK_GRAPH_VERSION | v27.0 (hoặc phiên bản còn được Meta hỗ trợ phù hợp app) |
+| PUBLIC_SITE_URL | https://www.tutamhieuhanh.com |
+| FACEBOOK_WEBHOOK_SECRET | Tự tạo một chuỗi ngẫu nhiên ít nhất 32 ký tự; lưu để dùng ở bước 6 |
+| ALLOWED_ORIGINS | https://www.tutamhieuhanh.com,https://tutamhieuhanh.com,https://hieu-va-thuong.kinhsach2570.workers.dev |
+
+Giữ SUPABASE_URL và SUPABASE_SERVICE_ROLE_KEY mặc định của Supabase. Không copy service role key ra frontend. ALLOWED_ORIGINS đang dùng cho manage-members cũng cần giữ đủ các tên miền ở trên.
+
+## Bước 6 — Tạo Database Webhook để chạy tự động dù bạn đóng trang
+1. Supabase &gt; Database &gt; Webhooks (hoặc Database &gt; Integrations &gt; Database Webhooks) &gt; Enable nếu chưa bật &gt; Create webhook.
+2. Name: hvt-facebook-new-job
+3. Schema: public. Table: facebook_outbox.
+4. Event: CHỈ chọn INSERT. Không chọn UPDATE hoặc DELETE để tránh vòng lặp khi ghi trạng thái.
+5. Type: HTTP Request. Method: POST.
+6. URL: https://PROJECT_REF.supabase.co/functions/v1/facebook-publish
+   Thay phần https://PROJECT_REF.supabase.co bằng Project URL của dự án đang dùng (Settings &gt; Data API / API). Không dùng địa chỉ website Cloudflare.
+7. Headers:
+   Content-Type = application/json
+   x-hvt-webhook-secret = CHÍNH XÁC chuỗi FACEBOOK_WEBHOOK_SECRET ở bước 5.
+8. Nếu có Timeout, đặt 5000ms. Save / Create webhook.
+9. Không tạo thêm webhook giống hệt. Cơ chế claim ở máy chủ chống gửi đồng thời cùng một job.
+
+Nếu webhook không gọi được Edge Function, bài vẫn nằm trong hàng chờ. Sau khi sửa webhook, bấm Gửi bài này cho từng bài chờ trong Admin; các INSERT mới sẽ tự chạy. Không có cam kết gửi lại vô hạn trong nền.
+
+## Bước 7 — Cập nhật GitHub / Cloudflare
+1. Sao lưu repository hiện tại.
+2. Chép toàn bộ dist vào đúng thư mục dist của GitHub. GIỮ NGUYÊN dist/config.js của bạn; ZIP cố ý không chứa file đó.
+3. Commit, đợi Cloudflare triển khai thành công.
+4. Mở https://www.tutamhieuhanh.com/admin, tải mới Ctrl+Shift+R, đăng nhập admin, chọn tab Facebook.
+5. Bấm Kiểm tra kết nối. Phải thấy đúng tên fanpage và Page ID. Nút này chỉ đọc, không đăng bài thử.
+6. Kiểm tra Database Webhook đã tạo, rồi bật Bật tự đăng nội dung mới lên fanpage &gt; Lưu chế độ.
+
+## Bước 8 — Kiểm tra một nội dung thật do bạn chọn
+1. Tạo bài viết trang chủ mới, nhập tiêu đề, GIỚI THIỆU NGẮN, ảnh bìa JPG/PNG công khai. Lưu nháp: chưa có bài Facebook.
+2. Khi sẵn sàng công khai, nhấn Đăng lên trang chủ. Bước này có thể tạo bài công khai trên fanpage ngay vì đã bật tự đăng.
+3. Admin &gt; Facebook &gt; Làm mới: xem trạng thái Đã đăng, chọn Xem trên Facebook.
+4. Mở link bài Facebook để chắc chắn về đúng bài trên website. Sửa bài cũ sẽ không tự đăng thêm bài hoặc sửa bài Facebook đã đăng.
+5. Thử Kinh/Sách mới hoặc một Chương/Phẩm/tập video mới sau khi đã thấy hoạt động với bài viết.
+
+## Xử lý lỗi
+- Chưa có cấu hình: thiếu Page ID/Page token, nhập sai tên secret hoặc Graph version.
+- Token hết hạn: tạo Page token mới, cập nhật Secret, Kiểm tra kết nối, sau đó Thử lại bài failed.
+- Thiếu quyền: xem Page token có quyền pages_manage_posts và pages_read_engagement, tài khoản có CREATE_CONTENT trên đúng Page và App có quyền phù hợp. Nếu cấp cho người ngoài vai trò, kiểm tra App Review/Advanced Access.
+- Failed to fetch: triển khai đúng tên facebook-publish, kiểm tra ALLOWED_ORIGINS và Verify JWT riêng hàm.
+- Bài pending: kiểm tra webhook và Logs của Edge Function. Kiểm tra chế độ enabled trước khi bấm Gửi bài này.
+- Bài uncertain / sending bị treo: sau khoảng 10 phút làm mới, lần sending gián đoạn được chuyển uncertain. Kiểm tra fanpage rồi Bỏ qua nếu bài đã có. Không bấm gửi lại mù quáng. Bản này không tự retry uncertain để tránh trùng.
+- Ảnh không đăng: dùng ảnh JPG/PNG public, dưới 10MB; ảnh trong bucket covers của app tối đa 5MB. Nếu Facebook từ chối WebP/URL ngoài, đổi bìa sang JPG/PNG rồi Thử lại. Không dùng link ảnh yêu cầu đăng nhập.
+- Tắt tự đăng: bỏ chọn và Lưu chế độ. Bài đã gửi vẫn còn trên Facebook; bài đang gửi có thể đã được Facebook tiếp nhận. Bài chờ được giữ để xử lý sau, không bị xóa.
+
+## Tài liệu chính thức
+- Meta Page Feed: https://developers.facebook.com/docs/graph-api/reference/page/feed/
+- Meta Page Photos: https://developers.facebook.com/docs/graph-api/reference/page/photos/
+- Graph API Explorer: https://developers.facebook.com/docs/graph-api/guides/explorer/
+- Supabase Database Webhooks: https://supabase.com/docs/guides/database/webhooks
+
+Đã kiểm thử bằng Facebook giả lập: quyền quản trị, webhook secret, ảnh/caption/link, không lấy thân bài, chống gửi trùng, lỗi quyền, gửi chưa rõ và SQL/RLS. Chưa xác minh đăng thật vì chưa có Page token hoặc kết nối fanpage của bạn.
+</pre></main></html>
