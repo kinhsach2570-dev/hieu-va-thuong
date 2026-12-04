@@ -10,8 +10,8 @@
   const configured=!!(https(base)&&key&&!unsafe);
   let session=null, refreshPending=null;
   const sessionKey='hvt-session:'+base;
-  function clearSession(){session=null;try{window.sessionStorage.removeItem(sessionKey)}catch{}}
-  if(configured){try{const cached=JSON.parse(window.sessionStorage.getItem(sessionKey));if(cached?.access_token&&cached?.refresh_token&&cached?.user?.id&&Number.isFinite(cached.expires_at))session=cached}catch{}}
+  function clearSession(){session=null;try{window.sessionStorage.removeItem(sessionKey)}catch{}try{window.localStorage.removeItem(sessionKey)}catch{}}
+  function syncSession(){try{const shared=window.localStorage?.getItem(sessionKey),old=window.sessionStorage?.getItem(sessionKey);const cached=JSON.parse(shared||old||'null');if(cached?.access_token&&cached?.refresh_token&&cached?.user?.id&&Number.isFinite(cached.expires_at))session=cached;else if(shared===null&&old===null)session=null}catch{}}if(configured)syncSession();window.addEventListener?.('storage',e=>{if(e.key===sessionKey){try{window.sessionStorage?.removeItem(sessionKey)}catch{}syncSession();window.dispatchEvent(new Event('hvt-auth-change'))}});
   const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   async function raw(path,options={}){
     if(!configured)throw Error(unsafe?'Cấu hình không hợp lệ: chỉ dùng publishable key hoặc anon key.':'Chưa kết nối Supabase. Điền cấu hình trong config.js trước.');
@@ -31,8 +31,8 @@
     })();
     return refreshPending;
   }
-  function setSession(next){session={...next,expires_at:next.expires_at||Math.floor(Date.now()/1000)+(next.expires_in||3600)};try{window.sessionStorage.setItem(sessionKey,JSON.stringify(session))}catch{}}
-  async function api(path,options={}){if(session&&session.expires_at<Date.now()/1000+60)await refresh();return raw(path,options)}
+  function setSession(next){session={...next,expires_at:next.expires_at||Math.floor(Date.now()/1000)+(next.expires_in||3600)};try{window.sessionStorage.setItem(sessionKey,JSON.stringify(session))}catch{}try{window.localStorage?.setItem(sessionKey,JSON.stringify(session))}catch{}}
+  async function api(path,options={}){syncSession();if(session&&session.expires_at<Date.now()/1000+60)await refresh();try{return await raw(path,options)}catch(e){if(e.status===401&&session?.refresh_token&&path==='/functions/v1/sutra-voice'){await refresh();return raw(path,options)}throw e}}
   async function signIn(email,password){
     const result=await raw('/auth/v1/token?grant_type=password',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});setSession(result);
     try{const membership=await api('/rest/v1/admins?select=user_id&user_id=eq.'+encodeURIComponent(result.user.id));if(!membership?.length)throw Error('Tài khoản này chưa được cấp quyền quản trị.');return result.user}
