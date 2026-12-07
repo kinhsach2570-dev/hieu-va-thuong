@@ -1,0 +1,27 @@
+.copy-mobile-entry,.copy-mobile-bar{display:none}
+@media(max-width:850px){
+.copy-mobile-entry{display:block;width:100%;margin:16px 0;min-height:48px;font-size:16px}
+/* Before entering, keep the reference close to the writing area. */
+#copyGrid{row-gap:12px}
+body.copy-mobile-focus{overflow:hidden;overscroll-behavior:none}
+body.copy-mobile-focus #copyGrid{position:fixed;z-index:100;top:var(--copy-vtop,0px);left:var(--copy-vleft,0px);width:var(--copy-vwidth,100%);height:var(--copy-vh,100dvh);box-sizing:border-box;display:flex;flex-direction:column;gap:6px;margin:0;padding:env(safe-area-inset-top,0px) max(8px,env(safe-area-inset-right,0px)) max(6px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));background:#f6f6ef;overflow:hidden}
+body.copy-mobile-focus #copyGrid .copy-mobile-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;flex:none;padding:4px 0}
+.copy-mobile-bar strong{flex:1;font-size:16px;white-space:nowrap}
+.copy-mobile-bar button{min-height:44px;min-width:44px;padding:5px 9px;border:1px solid #c6cebd;border-radius:7px;background:#fffef9;color:#294636;font:14px/1.5 Arial,sans-serif}
+.copy-mobile-bar button[data-mobile-save]{background:#304c3e;color:#fff}
+.copy-mobile-bar button:disabled{opacity:.5}
+.copy-mobile-status{flex:0 0 100%;font:12px/1.4 Arial,sans-serif;color:#4a5e48;max-height:34px;overflow:auto;white-space:normal}
+body.copy-mobile-focus #copyGrid>.copy-panel{display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden;border:1px solid #d1d9c8;border-radius:8px;background:#fffefa;flex:1 1 0}
+body.copy-mobile-focus #copyGrid>.copy-panel:last-child{flex:1.35 1 0}
+body.copy-mobile-focus #copyGrid .copy-panel-head{flex:none;padding:4px 10px;border:0;border-bottom:1px solid #dce1d3;border-radius:0}
+body.copy-mobile-focus #copyGrid .copy-panel-head h2{font:600 14px/1.6 Arial,sans-serif;margin:0}
+body.copy-mobile-focus #copyGrid .copy-panel-head p,body.copy-mobile-focus #copyGrid .copy-guide-tools{display:none}
+body.copy-mobile-focus #copyGrid #copyReference{flex:1;min-height:0;height:auto;max-height:none;padding:8px 12px;border:0;border-radius:0;font-size:18px;line-height:30px;--copy-line-height:30px;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+body.copy-mobile-focus #copyGrid #copyRich{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+body.copy-mobile-focus #copyGrid #copyRich>.rich-content{flex:1;min-height:0;height:auto;max-height:none;padding:8px 12px;border:0;border-radius:0;font-size:18px;line-height:30px;--copy-line-height:30px;background:repeating-linear-gradient(#fffef9 0,#fffef9 29px,#e1e6da 30px);background-position:0 8px;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scroll-padding:16px;touch-action:auto}
+body.copy-mobile-focus #copyGrid #copyRich>.rich-toolbar{display:none;flex:none;max-height:90px;overflow:auto;position:static;padding:4px;gap:4px;border:0;border-bottom:1px solid #d1d9c8}
+body.copy-mobile-focus.copy-mobile-format #copyGrid #copyRich>.rich-toolbar{display:flex}
+body.copy-mobile-focus #copyGrid #copyRich>.rich-toolbar button,body.copy-mobile-focus #copyGrid #copyRich>.rich-toolbar select{min-height:40px;font-size:16px}
+}
+@media(max-width:850px) and (orientation:landscape){body.copy-mobile-focus #copyGrid{flex-flow:row wrap;align-content:stretch;column-gap:8px}body.copy-mobile-focus #copyGrid .copy-mobile-bar{flex:0 0 100%}body.copy-mobile-focus #copyGrid>.copy-panel,body.copy-mobile-focus #copyGrid>.copy-panel:last-child{flex:1 1 0;min-width:0}}
+@media print{.copy-mobile-entry,.copy-mobile-bar{display:none!important}}

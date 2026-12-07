@@ -2,7 +2,7 @@
    The editor's content, HTML, caret and undo history are left intact. */
 #copyGrid{--copy-line-height:40px;--copy-font-size:21px;column-gap:24px;row-gap:0;align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 #copyGrid>.copy-panel,#copyRich{display:contents}
-#copyGrid>.copy-panel:first-child>.copy-panel-head{grid-column:1;grid-row:1}
+#copyGrid>.copy-panel:first-of-type>.copy-panel-head{grid-column:1;grid-row:1}
 #copyGrid>.copy-panel:last-child>.copy-panel-head{grid-column:2;grid-row:1}
 #copyGrid .copy-panel-head{border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;min-width:0;padding:18px 22px;background:#f0f2e9}
 #copyGrid .copy-panel-head h2{font-size:26px;margin:0}
