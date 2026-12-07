@@ -1,0 +1,3 @@
+/* Preserve the full sacred artwork at every screen width. */
+.home-sacred-banner{width:100%;margin:0;padding:0;line-height:0;background:#244b3e;overflow:hidden}
+.home-sacred-banner img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
