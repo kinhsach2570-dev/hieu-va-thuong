@@ -1,0 +1,27 @@
+/* V25: scoped to the main library; homepage posts keep their card design. */
+#cards.library-list-mode{display:block;min-width:0}
+.library-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.library-table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;background:#fffefa;border:1px solid #dddccf;border-radius:18px;overflow:hidden;box-shadow:0 12px 38px #273d2d08;text-align:left}
+.library-table .library-cover-col{width:172px}
+.library-table th{background:#eff1e7;color:#58604d;font:600 12px/1.6 Arial,sans-serif;letter-spacing:1px;padding:17px 24px;border-bottom:1px solid #d9dece}
+.library-table td{padding:0;vertical-align:middle;border-bottom:1px solid #e8e7db}
+.library-table tbody tr:last-child td{border-bottom:0}
+.library-table tbody tr{transition:background .18s ease}
+.library-table tbody tr:hover,.library-table tbody tr:focus-within{background:#f3f5eb}
+.library-table button{touch-action:manipulation}
+.library-cover-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:186px;padding:22px;border:0;background:transparent;cursor:pointer;border-radius:6px}
+.library-thumb{position:relative;display:flex;align-items:center;justify-content:center;width:102px;height:140px;flex-shrink:0;border-radius:5px;background:#e9eddf;box-shadow:0 5px 14px #253e2920;color:#78815f;overflow:hidden}
+.library-thumb>span{font-size:35px;position:absolute}
+.library-thumb img{position:relative;width:100%;height:100%;object-fit:contain;background:#f1f0e6;display:block}
+.library-thumb-video{height:80px}
+.library-row-content{display:flex;align-items:center;padding-right:24px;gap:16px;min-width:0}
+.library-title-link{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;padding:23px 8px 23px 0;min-height:150px;background:transparent;border:0;cursor:pointer;color:#263b2f;white-space:normal;overflow-wrap:anywhere}
+.library-kind{font:600 11px/1.7 Arial,sans-serif;color:#826a39;letter-spacing:1.5px;text-transform:uppercase}
+.library-item-title{font-family:Georgia,'Times New Roman',serif;font-size:27px;line-height:1.45;letter-spacing:normal}
+.library-author{font:15px/1.7 Arial,sans-serif;color:#60675b}
+.library-open-hint{font:13px/1.7 Arial,sans-serif;color:#526951;margin-top:4px}
+.library-table .bookmark{flex:0 0 46px;min-width:46px;min-height:46px;border-radius:50%;color:#667452}
+.library-title-link:hover .library-item-title{text-decoration:underline;text-decoration-color:#bca773;text-underline-offset:6px}
+.library-table button:focus-visible{outline:3px solid #92743c;outline-offset:-4px}
+@media(max-width:600px){.library-table{border-radius:12px}.library-table .library-cover-col{width:104px}.library-table th{padding:13px 12px;letter-spacing:0;font-size:11px}.library-cover-link{padding:16px 10px;min-height:150px}.library-thumb{width:74px;height:106px}.library-thumb-video{height:58px}.library-row-content{gap:4px;padding-right:8px}.library-title-link{min-height:150px;padding:16px 2px;gap:5px}.library-item-title{font-size:20px;line-height:1.5}.library-author{font-size:13px}.library-kind{font-size:10px;letter-spacing:1px}.library-open-hint{font-size:12px}.library-table .bookmark{flex-basis:44px;min-width:44px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){.library-table tbody tr{transition:none}}
