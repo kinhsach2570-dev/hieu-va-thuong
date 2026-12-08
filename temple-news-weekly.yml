@@ -1,0 +1,30 @@
+name: Cap nhat tin cac chua hang tuan
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: temple-news-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read temple sources
+        run: python scripts/update-temple-news.py
+      - name: Commit updated link index
+        run: |
+          git config user.name 'Hiểu và Thương News'
+          git config user.email 'news-bot@users.noreply.github.com'
+          git add dist/data/temple-news.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update temple news index'
+            git push
+          fi
