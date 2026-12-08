@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '0 0 * * 1'
   workflow_dispatch:
+    inputs:
+      source_id:
+        description: 'Mã nguồn cần cập nhật ngay; để trống để cập nhật tất cả'
+        required: false
+        type: string
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -11,14 +17,21 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read temple sources
-        run: python scripts/update-temple-news.py
+      - name: Read temple sources from admin registry
+        env:
+          TEMPLE_SOURCE_ID: ${{ inputs.source_id }}
+          TEMPLE_SOURCES_MODE: database
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+        run: python -u scripts/update-temple-news.py
       - name: Commit updated link index
         run: |
           git config user.name 'Hiểu và Thương News'
