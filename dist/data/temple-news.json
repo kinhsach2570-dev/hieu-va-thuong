@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T05:05:32.509073+00:00",
+  "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
+  "sources": [
+    {
+      "id": "hoang-phap",
+      "name": "Chùa Hoằng Pháp",
+      "website": "https://chuahoangphap.com.vn/",
+      "checked_at": "2026-12-08T05:05:32.509073+00:00",
+      "last_success": "2026-12-08T05:05:32.509073+00:00",
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "ĐẠO TRÀNG MINH CHẤT TRANG NGHIÊM TỔ CHỨC KHÓA TU “NIỆM PHẬT MỘT NGÀY” LẦN THỨ 10 (2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-dao-trang-minh-chat-trang-nghiem-to-chuc-khoa-tu-niem-phat-mot-ngay-lan-thu-10-2026-8323/",
+      "published_at": "2026-12-06",
+      "id": "732fe1ec04b8eea2e2325398",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "KHÓA TU SINH VIÊN HƯỚNG VỀ PHẬT PHÁP | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-khoa-tu-sinh-vien-huong-ve-phat-phap-chua-hoang-phap-8324/",
+      "published_at": "2026-12-06",
+      "id": "98940ace77b27127488ed80a",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "Đại đức Giác Minh Luật - Trụ trì tu viện Am Mây (Hoa Kỳ) phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-dai-duc-giac-minh-luat-tru-tri-tu-vien-am-may-hoa-ky-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8322/",
+      "published_at": "2026-12-03",
+      "id": "13d7497973069db08d01689d",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "LỄ QUY Y TAM BẢO LẦN 05 (2026) - CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-le-quy-y-tam-bao-lan-05-2026-chua-hoang-phap-8321/",
+      "published_at": "2026-11-29",
+      "id": "8bd6108cffe8f7dc77c7eb51",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "Ni sư Đàm Luyến - Trụ trì chùa Phúc Yên (xã Quảng Oai, TP. Hà Nội) phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-ni-su-dam-luyen-tru-tri-chua-phuc-yen-xa-quang-oai-tp-ha-noi-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8320/",
+      "published_at": "2026-11-28",
+      "id": "f0df49231b1d838495d3bc57",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "Khoá tu thiếu nhi Em Về Bên Phật lần thứ 80.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-khoa-tu-thieu-nhi-em-ve-ben-phat-lan-thu-80-8319/",
+      "published_at": "2026-11-28",
+      "id": "a5b47ef1d77ff923eeba9c2b",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "BÀI CẢM NHẬN LỄ GIỖ TỔ 16/10 BÍNH NGỌ (2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-bai-cam-nhan-le-gio-to-1610-binh-ngo-2026-8318/",
+      "published_at": "2026-11-27",
+      "id": "c8ce23be912f72cb93011b5b",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "Viếng tang lễ Trưởng lão Hòa thượng Thích Đức Nghiệp - Phó Pháp chủ kiêm Giám luật Hội đồng Chứng minh GHPGVN.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-vieng-tang-le-truong-lao-hoa-thuong-thich-duc-nghiep-pho-phap-chu-kiem-giam-luat-hoi-dong-chung-minh-ghpgvn-8317/",
+      "published_at": "2026-11-26",
+      "id": "16e9a16750f58434c767f39b",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    }
+  ]
+}
