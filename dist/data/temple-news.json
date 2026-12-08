@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T05:05:32.509073+00:00",
+  "checked_at": "2026-12-08T08:17:28.511540+00:00",
   "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
   "sources": [
+    {
+      "id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
+      "website": "https://khoatu.truclam.ca/",
+      "checked_at": "2026-12-08T08:17:28.511540+00:00",
+      "last_success": null,
+      "error": "Chưa cập nhật được nguồn; giữ tin cũ nếu có. Không tìm thấy RSS/Atom hoặc danh sách bài có ngày đọc được. Nguồn có thể dùng JavaScript/Google Drive; cần nguồn tin công khai phù hợp."
+    },
     {
       "id": "hoang-phap",
       "name": "Chùa Hoằng Pháp",
