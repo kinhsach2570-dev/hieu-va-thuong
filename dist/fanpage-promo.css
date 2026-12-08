@@ -1,0 +1,22 @@
+/* Public, member and copying pages: normal-flow promotion, no overlay or SDK. */
+.fanpage-promo{margin:20px auto 38px;padding:0 4%;max-width:1320px;box-sizing:border-box}
+.fanpage-card{display:grid;grid-template-columns:minmax(200px,.8fr) minmax(0,2fr);color:#233d30;text-decoration:none;background:#f0f2e8;border:1px solid #cbd5c3;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px #243d2c0a;transition:box-shadow .2s ease,border-color .2s ease}
+.fanpage-art{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:280px;padding:32px 24px;background:radial-gradient(ellipse at top right,#74826070,transparent 65%),#234a39;color:#e6d5a6;overflow:hidden}
+.fanpage-art:before{content:'';position:absolute;inset:14px;border:1px solid #c8ac6655;border-radius:10px;pointer-events:none}
+.fanpage-logo{display:flex;align-items:center;justify-content:center;width:104px;height:104px;font-size:66px;line-height:1;color:#e3cb90}
+.fanpage-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.fanpage-art-name{font:600 12px/1.8 Arial,sans-serif;letter-spacing:2px;text-align:center}
+.fanpage-facebook-icon{position:absolute;bottom:24px;right:24px;width:34px;height:34px;border-radius:8px;background:#1877f2;color:#fff;font:bold 31px/39px Arial,sans-serif;text-align:center}
+.fanpage-copy{padding:34px 40px;align-self:center;min-width:0}
+.fanpage-eyebrow{font:600 11px/1.8 Arial,sans-serif;letter-spacing:1.8px;color:#806a3c}
+.fanpage-copy h2{font:normal 34px/1.3 Georgia,'Times New Roman',serif;letter-spacing:normal;color:#233d30;margin:12px 0}
+.fanpage-copy p{font-size:16px;line-height:1.85;color:#53614f;margin:0 0 22px;max-width:630px}
+.fanpage-cta{display:inline-flex;justify-content:center;align-items:center;gap:24px;min-height:48px;padding:10px 22px;box-sizing:border-box;background:#304f3e;color:#fffef5;border:1px solid #304f3e;border-radius:8px;font:600 15px/1.7 Arial,sans-serif}
+.fanpage-link-note{display:block;margin-top:10px;font:12px/1.6 Arial,sans-serif;color:#6c735f}
+.fanpage-card:hover{border-color:#9caa8b;box-shadow:0 15px 38px #243d2c18}
+.fanpage-card:hover .fanpage-cta{background:#234333}
+.fanpage-card:focus-visible{outline:3px solid #9b7d42;outline-offset:5px}
+.copy-main>.fanpage-promo,.profile-main>.fanpage-promo{padding:0;margin-top:30px}
+@media(max-width:600px){.fanpage-promo{padding:0 5%;margin:16px auto 28px}.fanpage-card{grid-template-columns:minmax(0,1fr);border-radius:14px}.fanpage-art{min-height:0;padding:20px 58px;flex-direction:row;gap:14px}.fanpage-art:before{inset:8px}.fanpage-logo{width:64px;height:64px;flex:0 0 64px;font-size:42px}.fanpage-art-name{font-size:11px;letter-spacing:1px;max-width:150px}.fanpage-facebook-icon{bottom:16px;right:16px;width:28px;height:28px;font-size:26px;line-height:32px}.fanpage-copy{padding:25px 23px}.fanpage-copy h2{font-size:28px}.fanpage-copy p{font-size:15px}.fanpage-eyebrow{font-size:10px;letter-spacing:1px}.fanpage-cta{width:100%}}
+@media(prefers-reduced-motion:reduce){.fanpage-card{transition:none}}
+@media print{.fanpage-promo{display:none!important}}
