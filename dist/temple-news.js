@@ -1,5 +1,5 @@
 (()=>{'use strict';const $=s=>document.querySelector(s),size=12;let items=[],sources=[],page=1,checked='';
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc=s=>String(s??'').normalize('NFC').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=(value,base)=>{try{const u=new URL(value),b=new URL(base||value);return u.protocol==='https:'&&!u.username&&!u.password&&u.hostname===b.hostname?u.href:null}catch{return null}};
 const stamp=(s,day=false)=>{if(!s)return day?'Nguồn chưa ghi ngày':'Chưa cập nhật thành công';const d=new Date(day?s+'T00:00:00+07:00':s);return Number.isNaN(d.getTime())?'Chưa rõ ngày':new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',dateStyle:'short',...(day?{}:{timeStyle:'short'})}).format(d)};
 function render(){const q=$('#templeSearch').value.normalize('NFC').toLocaleLowerCase('vi').trim(),id=$('#templeSource').value;const list=items.filter(i=>(id==='all'||i.source_id===id)&&(i.title+' '+sources.find(s=>s.id===i.source_id)?.name).normalize('NFC').toLocaleLowerCase('vi').includes(q));const pages=Math.max(1,Math.ceil(list.length/size));page=Math.min(Math.max(1,page),pages);
