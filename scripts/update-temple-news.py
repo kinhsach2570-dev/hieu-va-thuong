@@ -27,7 +27,7 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 def fetch(address):
     public_address(address)
-    with urllib.request.build_opener(SafeRedirect()).open(urllib.request.Request(address,headers={'User-Agent':UA}),timeout=25) as r:
+    with urllib.request.build_opener(SafeRedirect()).open(urllib.request.Request(address,headers={'User-Agent':UA}),timeout=12) as r:
         data=r.read(2_000_001)
         if len(data)>2_000_000:raise ValueError('Nguồn quá lớn')
         return data.decode('utf-8-sig')
@@ -99,12 +99,15 @@ def load_sources():
     endpoint=base+'/rest/v1/temple_news_sources?select=id,name,website,enabled&enabled=eq.true&order=created_at.asc&limit=51'
     headers={'apikey':key}
     if key.startswith('eyJ'):headers['Authorization']='Bearer '+key
-    with urllib.request.build_opener(SafeRedirect()).open(urllib.request.Request(endpoint,headers=headers),timeout=20) as r:
-        payload=r.read(200001)
-        if len(payload)>200000:raise ValueError('Danh sách nguồn quá lớn')
-    rows=json.loads(payload)
+    def registry_read(address):
+        with urllib.request.build_opener(SafeRedirect()).open(urllib.request.Request(address,headers=headers),timeout=20) as r:
+            payload=r.read(200001)
+            if len(payload)>200000:raise ValueError('Danh sách nguồn quá lớn')
+        return json.loads(payload)
+    rows=registry_read(endpoint)
+    pending=registry_read(base+'/rest/v1/temple_news_dispatch?select=source_id,requested_at,status&status=neq.error&limit=51')
     if not isinstance(rows,list) or len(rows)>50:raise ValueError('Tối đa 50 nguồn cho một lịch chạy')
-    return [{**r,'feed_url':r['website'],'adapter':'auto'} for r in rows if r.get('enabled') and isinstance(r.get('name'),str) and isinstance(r.get('id'),str)]
+    return [{**r,'feed_url':r['website'],'adapter':'auto','pending_at':next((x['requested_at'] for x in pending if x['source_id']==r['id']),None)} for r in rows if r.get('enabled') and isinstance(r.get('name'),str) and isinstance(r.get('id'),str)]
 def read_source(source):
     base=source['website'];cache={};requests=0;robot=None
     def read(address):
@@ -154,17 +157,25 @@ def read_source(source):
     if result:return result[:40],'Bài viết có ngày công bố',base
     raise ValueError('Không tìm thấy RSS/Atom hoặc danh sách bài có ngày đọc được. Nguồn có thể dùng JavaScript/Google Drive; cần nguồn tin công khai phù hợp.')
 def main():
-    dest=ROOT/'dist/data/temple-news.json';sources=load_sources();old=json.loads(dest.read_text()) if dest.exists() else {'items':[],'sources':[]};now=datetime.now(timezone.utc).isoformat();all_items=[];states=[]
+    dest=ROOT/'dist/data/temple-news.json';sources=load_sources();old=json.loads(dest.read_text()) if dest.exists() else {'items':[],'sources':[]};now=datetime.now(timezone.utc).isoformat();all_items=[];states=[];target=os.environ.get('TEMPLE_SOURCE_ID','').strip()
+    if target and not any(s['id']==target for s in sources):
+        print('Nguồn vừa yêu cầu đã tắt hoặc bị xóa; chỉ xử lý các yêu cầu còn chờ.',flush=True);target='__pending_only__'
+    if target:sources.sort(key=lambda s:s['id']!=target)
     for s in sources:
         if not s.get('enabled'):continue
         previous=next((r for r in old.get('sources',[]) if r['id']==s['id']),{})
         state={k:s[k] for k in ('id','name','website')};state.update({'checked_at':now,'last_success':previous.get('last_success'),'error':None})
         existing=[r for r in old.get('items',[]) if r.get('source_id')==s['id']]
+        requested=s.get('pending_at');last=previous.get('checked_at')
+        outstanding=bool(requested and (not last or datetime.fromisoformat(requested.replace('Z','+00:00'))>datetime.fromisoformat(last.replace('Z','+00:00'))))
+        if target and s['id']!=target and not outstanding:
+            all_items.extend(existing);states.append(previous or {**state,'error':'Chưa có kết quả cập nhật nguồn này.'});continue
+        print('Đang kiểm tra nguồn:',s['name'],flush=True)
         try:
             rows,method,detected=read_source(s)
             state.update({'method':method,'detected_feed':detected})
             if not rows:raise ValueError('Không đọc được tin; giữ kết quả lần trước')
-            existing=merge(existing,rows,s,now);state['last_success']=now
+            existing=merge(existing,rows,s,now);state['last_success']=now;print('Đã đọc',len(rows),'mục từ',s['name'],flush=True)
         except Exception as e:state['error']='Chưa cập nhật được nguồn; giữ tin cũ nếu có. '+str(e)[:200];print(s['id'],str(e)[:180],file=sys.stderr)
         all_items.extend(existing);states.append(state);time.sleep(1)
     output={'schema_version':1,'checked_at':now,'schedule':'Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)','sources':states,'items':sorted(all_items,key=lambda r:(r.get('published_at') or '',r.get('collected_at','')),reverse=True)}
