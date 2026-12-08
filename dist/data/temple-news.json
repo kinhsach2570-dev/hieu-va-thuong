@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T08:19:28.734402+00:00",
+  "checked_at": "2026-12-08T08:20:51.394083+00:00",
   "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
   "sources": [
     {
       "id": "6ae63615-b483-4b93-807b-02b4509f7146",
       "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
-      "website": "https://khoatu.truclam.ca/",
-      "checked_at": "2026-12-08T08:19:28.734402+00:00",
-      "last_success": null,
-      "error": "Chưa cập nhật được nguồn; giữ tin cũ nếu có. Không tìm thấy RSS/Atom hoặc danh sách bài có ngày đọc được. Nguồn có thể dùng JavaScript/Google Drive; cần nguồn tin công khai phù hợp."
+      "website": "https://www.truclam.ca/vi/truclam",
+      "checked_at": "2026-12-08T08:20:51.394083+00:00",
+      "last_success": "2026-12-08T08:20:51.394083+00:00",
+      "error": null,
+      "method": "RSS/Atom tự nhận diện",
+      "detected_feed": "https://www.truclam.ca/vi/blog-feed.xml"
     },
     {
       "id": "hoang-phap",
@@ -86,6 +88,54 @@
       "id": "16e9a16750f58434c767f39b",
       "source_id": "hoang-phap",
       "collected_at": "2026-12-08T05:05:32.509073+00:00"
+    },
+    {
+      "title": "Thơ, KHÔNG",
+      "url": "https://www.truclam.ca/vi/post/th%C6%A1-kh%C3%B4ng",
+      "published_at": "2024-06-04",
+      "id": "f6bb51760c4a0f27d0575a1c",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
+    },
+    {
+      "title": "MAGIC IN THE AIR",
+      "url": "https://www.truclam.ca/post/magic-in-the-air",
+      "published_at": "2024-06-03",
+      "id": "1fb2758a9bc52e14151e36ea",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
+    },
+    {
+      "title": "TÂM THƯ XÂY DỰNG QUÁN ÂM PHẬT ĐÀI",
+      "url": "https://www.truclam.ca/vi/post/t%C3%A2m-th%C6%B0-x%C3%A2y-d%E1%BB%B1ng-qu%C3%A1n-%C3%A2m-ph%E1%BA%ADt-%C4%91%C3%A0i",
+      "published_at": "2024-04-25",
+      "id": "6107f85bb516f94fd88540e5",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
+    },
+    {
+      "title": "Thuyết Giảng Trao Đổi",
+      "url": "https://www.truclam.ca/vi/post/thuy%E1%BA%BFt-gi%E1%BA%A3ng-trao-%C4%91%E1%BB%95i",
+      "published_at": "2024-04-25",
+      "id": "353d787a7c05ca5cb4f3541a",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
+    },
+    {
+      "title": "GIỌT MƯA TRÊN LÁ",
+      "url": "https://www.truclam.ca/vi/post/gi%E1%BB%8Dt-m%C6%B0a-tr%C3%AAn-l%C3%A1",
+      "published_at": "2024-04-25",
+      "id": "91163156d22f6657347fcacf",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
+    },
+    {
+      "title": "NỘI QUY KHÓA TU",
+      "url": "https://www.truclam.ca/vi/post/n%E1%BB%99i-quy-kh%C3%B3a-tu",
+      "published_at": "2024-04-25",
+      "id": "681d47802088877e19073137",
+      "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "collected_at": "2026-12-08T08:20:51.394083+00:00"
     }
   ]
 }
