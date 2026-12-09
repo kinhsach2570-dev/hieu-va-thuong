@@ -25,3 +25,11 @@
 .library-table button:focus-visible{outline:3px solid #92743c;outline-offset:-4px}
 @media(max-width:600px){.library-table{border-radius:12px}.library-table .library-cover-col{width:104px}.library-table th{padding:13px 12px;letter-spacing:0;font-size:11px}.library-cover-link{padding:16px 10px;min-height:150px}.library-thumb{width:74px;height:106px}.library-thumb-video{height:58px}.library-row-content{gap:4px;padding-right:8px}.library-title-link{min-height:150px;padding:16px 2px;gap:5px}.library-item-title{font-size:20px;line-height:1.5}.library-author{font-size:13px}.library-kind{font-size:10px;letter-spacing:1px}.library-open-hint{font-size:12px}.library-table .bookmark{flex-basis:44px;min-width:44px;min-height:44px}}
 @media(prefers-reduced-motion:reduce){.library-table tbody tr{transition:none}}
+
+/* V33: embed complete Vietnamese fonts; isolate list text from decorative serif fonts. */
+@font-face{font-family:"HVT Library VN";src:url("fonts/hvt-sans.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"HVT Library VN";src:url("fonts/hvt-sans-bold.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+#cards.library-list-mode .library-table{font-family:"HVT Library VN",Arial,sans-serif}
+#cards.library-list-mode .library-table .library-item-title{font-family:"HVT Library VN",Arial,sans-serif;font-weight:700;font-style:normal;font-size:25px;line-height:1.6;letter-spacing:normal;word-spacing:normal;text-transform:none;font-feature-settings:normal;font-variant:normal}
+#cards.library-list-mode .library-table .library-author,#cards.library-list-mode .library-table .library-open-hint,#cards.library-list-mode .library-table th,#cards.library-list-mode .library-table .library-kind{font-family:"HVT Library VN",Arial,sans-serif;letter-spacing:normal}
+@media(max-width:600px){#cards.library-list-mode .library-table .library-item-title{font-size:19px;line-height:1.65}}
