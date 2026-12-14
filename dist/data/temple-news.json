@@ -1,37 +1,61 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T08:26:56.613141+00:00",
+  "checked_at": "2026-12-14T01:24:05.590322+00:00",
   "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
   "sources": [
-    {
-      "id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
-      "website": "https://www.truclam.ca/vi/blog-feed.xml",
-      "checked_at": "2026-12-08T08:26:56.613141+00:00",
-      "last_success": "2026-12-08T08:26:56.613141+00:00",
-      "error": null,
-      "method": "RSS/Atom",
-      "detected_feed": "https://www.truclam.ca/vi/blog-feed.xml"
-    },
     {
       "id": "hoang-phap",
       "name": "Chùa Hoằng Pháp",
       "website": "https://chuahoangphap.com.vn/",
-      "checked_at": "2026-12-08T08:22:07.722884+00:00",
-      "last_success": "2026-12-08T05:05:32.509073+00:00",
-      "error": "Chưa cập nhật được nguồn; giữ tin cũ nếu có. Không đọc được tin; giữ kết quả lần trước",
+      "checked_at": "2026-12-14T01:24:05.590322+00:00",
+      "last_success": "2026-12-14T01:24:05.590322+00:00",
+      "error": null,
       "method": "Danh sách Tin mới",
       "detected_feed": "https://chuahoangphap.com.vn/"
+    },
+    {
+      "id": "6ae63615-b483-4b93-807b-02b4509f7146",
+      "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
+      "website": "https://www.truclam.ca/vi/blog-feed.xml",
+      "checked_at": "2026-12-14T01:24:05.590322+00:00",
+      "last_success": "2026-12-14T01:24:05.590322+00:00",
+      "error": null,
+      "method": "RSS/Atom",
+      "detected_feed": "https://www.truclam.ca/vi/blog-feed.xml"
     }
   ],
   "items": [
+    {
+      "title": "Gia đình Phật tử Nguyên Nghĩa phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP.Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-gia-dinh-phat-tu-nguyen-nghia-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8328/",
+      "published_at": "2026-12-11",
+      "id": "38df3f4330d6b2fa4acfc45b",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+    },
+    {
+      "title": "CHUYẾN THĂM VÀ THUYẾT PHÁP TẠI CHÙA HOẰNG PHÁP (MELBOURNE, ÚC).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-chuyen-tham-va-thuyet-phap-tai-chua-hoang-phap-melbourne-uc-8327/",
+      "published_at": "2026-12-09",
+      "id": "9899c0924377322b594e8933",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+    },
+    {
+      "title": "LỄ SÁM HỐI (30/10 BÍNH NGỌ) | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-le-sam-hoi-3010-binh-ngo-chua-hoang-phap-8326/",
+      "published_at": "2026-12-09",
+      "id": "3d83e23e3fdc6758673a0002",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+    },
     {
       "title": "ĐẠO TRÀNG MINH CHẤT TRANG NGHIÊM TỔ CHỨC KHÓA TU “NIỆM PHẬT MỘT NGÀY” LẦN THỨ 10 (2026).",
       "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-dao-trang-minh-chat-trang-nghiem-to-chuc-khoa-tu-niem-phat-mot-ngay-lan-thu-10-2026-8323/",
       "published_at": "2026-12-06",
       "id": "732fe1ec04b8eea2e2325398",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "KHÓA TU SINH VIÊN HƯỚNG VỀ PHẬT PHÁP | CHÙA HOẰNG PHÁP.",
@@ -39,7 +63,15 @@
       "published_at": "2026-12-06",
       "id": "98940ace77b27127488ed80a",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+    },
+    {
+      "title": "KHÓA TU THIẾU NHI EM VỀ BÊN PHẬT LẦN THỨ 81 | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-khoa-tu-thieu-nhi-em-ve-ben-phat-lan-thu-81-chua-hoang-phap-8325/",
+      "published_at": "2026-12-06",
+      "id": "55753bd20b441666d3e693e2",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Đại đức Giác Minh Luật - Trụ trì tu viện Am Mây (Hoa Kỳ) phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
@@ -47,7 +79,7 @@
       "published_at": "2026-12-03",
       "id": "13d7497973069db08d01689d",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "LỄ QUY Y TAM BẢO LẦN 05 (2026) - CHÙA HOẰNG PHÁP.",
@@ -55,7 +87,7 @@
       "published_at": "2026-11-29",
       "id": "8bd6108cffe8f7dc77c7eb51",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Ni sư Đàm Luyến - Trụ trì chùa Phúc Yên (xã Quảng Oai, TP. Hà Nội) phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
@@ -63,7 +95,7 @@
       "published_at": "2026-11-28",
       "id": "f0df49231b1d838495d3bc57",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Khoá tu thiếu nhi Em Về Bên Phật lần thứ 80.",
@@ -71,7 +103,7 @@
       "published_at": "2026-11-28",
       "id": "a5b47ef1d77ff923eeba9c2b",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "BÀI CẢM NHẬN LỄ GIỖ TỔ 16/10 BÍNH NGỌ (2026).",
@@ -79,7 +111,7 @@
       "published_at": "2026-11-27",
       "id": "c8ce23be912f72cb93011b5b",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Viếng tang lễ Trưởng lão Hòa thượng Thích Đức Nghiệp - Phó Pháp chủ kiêm Giám luật Hội đồng Chứng minh GHPGVN.",
@@ -87,7 +119,7 @@
       "published_at": "2026-11-26",
       "id": "16e9a16750f58434c767f39b",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-08T05:05:32.509073+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Thơ, KHÔNG",
@@ -95,7 +127,7 @@
       "published_at": "2024-06-04",
       "id": "f6bb51760c4a0f27d0575a1c",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "MAGIC IN THE AIR",
@@ -103,7 +135,7 @@
       "published_at": "2024-06-03",
       "id": "1fb2758a9bc52e14151e36ea",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "TÂM THƯ XÂY DỰNG QUÁN ÂM PHẬT ĐÀI",
@@ -111,7 +143,7 @@
       "published_at": "2024-04-25",
       "id": "6107f85bb516f94fd88540e5",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "Thuyết Giảng Trao Đổi",
@@ -119,7 +151,7 @@
       "published_at": "2024-04-25",
       "id": "353d787a7c05ca5cb4f3541a",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "GIỌT MƯA TRÊN LÁ",
@@ -127,7 +159,7 @@
       "published_at": "2024-04-25",
       "id": "91163156d22f6657347fcacf",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     },
     {
       "title": "NỘI QUY KHÓA TU",
@@ -135,7 +167,7 @@
       "published_at": "2024-04-25",
       "id": "681d47802088877e19073137",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-08T08:26:56.613141+00:00"
+      "collected_at": "2026-12-14T01:24:05.590322+00:00"
     }
   ]
 }
