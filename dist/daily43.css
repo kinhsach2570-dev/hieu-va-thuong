@@ -1,0 +1,16 @@
+.garden43,.paper43{font-family:"HVT Renewal",Arial,sans-serif;color:#254c40;overflow-wrap:anywhere}
+#archive43,#saved43{margin:22px 4%;padding:clamp(16px,3vw,32px);background:#fffdf7;border:1px solid #d9decd;border-radius:18px}
+.garden43 summary,#saved43 h2{font-size:clamp(19px,2vw,25px);font-weight:600;cursor:pointer;line-height:1.55}
+.tools43,.savedrow43,.filters43{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.garden43 button,.garden43 a{font:600 14px/1.55 "HVT Renewal",Arial,sans-serif;color:#244b40;display:inline-flex;align-items:center;min-height:46px;padding:10px 16px;border:1px solid #c8d5c8;background:#f8faf4;border-radius:24px;cursor:pointer;text-decoration:none;box-sizing:border-box;max-width:100%}
+.tools43 button:first-child,.garden43 button:hover,.garden43 a:hover{background:#204e40;color:#fffbee}
+.garden43 button[aria-pressed=true]{background:#f7ebd7;color:#704729}
+.filters43 label{display:grid;gap:6px;flex:1 1 220px;min-width:0;font-size:14px}
+.filters43 input{width:100%;min-width:0;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #cdd6ca;background:white;color:#243f34;font:16px "HVT Renewal",Arial,sans-serif}
+#results43 a,.savedrow43 a{display:flex;flex:1;border:0;border-bottom:1px solid #e3e6da;border-radius:0;margin:6px 0;padding:14px}
+#topics43 a{margin:0 7px 10px 0}
+.paper43{max-width:66ch;margin:auto;font-size:clamp(18px,2vw,21px);line-height:1.95;white-space:pre-line;color:inherit}
+.paper43 blockquote{margin:1em 0;padding:1em;border-left:3px solid #ad8f58;background:#85976812}
+.paper43 h3{font-size:1.08em;line-height:1.6}
+@media(max-width:480px){.tools43 button:first-child{width:100%;justify-content:center}.garden43 button,.garden43 a{font-size:13px;padding:10px 12px}}
+#savedFold43{margin-top:16px}#savedFold43 summary{font-size:15px;color:#76582c}#topics43 button{margin:0 6px 8px 0}
