@@ -1,0 +1,16 @@
+#reader.reader-content-first .chapter-article,#reader.reader-content-first .body-text{max-width:70ch;margin-inline:auto;overflow-wrap:anywhere}
+#reader.reader-content-first .rich-document p{margin-block:1em}
+#reader.has42 .reader-quickbar{position:static;margin:12px 0;padding:6px;flex-wrap:wrap}
+.lotus42{box-sizing:border-box;position:sticky;bottom:0;z-index:15;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#163e35;color:#fff9ea;border-radius:17px 17px 0 0;box-shadow:0 -5px 24px #14352b22;font:14px/1.4 "HVT Renewal",Arial,sans-serif}
+body>.lotus42{position:fixed;inset:auto 0 0;margin:auto;width:min(740px,100%);z-index:1000}
+body.mini42{padding-bottom:160px}
+.lotus42>div{display:flex;gap:6px;align-items:center}
+.lotus42 button{font:inherit;min-width:0;min-height:44px;border:0;background:transparent;color:inherit;padding:5px;cursor:pointer;border-radius:10px}
+.lotus42 [data-return]{flex:1;text-align:left;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:#ffe5b0}
+.lotus42 .keys42 button{flex:1;background:#285449}
+.lotus42 .keys42 [data-toggle]{background:#f4e2b9;color:#163e35;font-weight:bold}
+.lotus42 button:disabled{opacity:.54}
+.lotus42 button:focus-visible{outline:2px solid #ffdc89}
+.resume42{display:inline-block;padding:12px 18px;border-radius:22px;background:#e4eee6;color:#21483b;font-size:15px}
+#reader.has42{scroll-padding-bottom:150px}
+@media(max-width:600px){.lotus42{padding-inline:6px;font-size:12px}.lotus42>div{gap:3px}#reader .lotus42{margin-inline:-12px}#reader.has42 .reader-chapter-header select,#reader.has42 .listen-panel select{font-size:16px;max-width:100%}#reader.has42 .chapter-article{padding-inline:2px}}
