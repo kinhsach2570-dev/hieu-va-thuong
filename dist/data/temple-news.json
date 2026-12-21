@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T01:24:05.590322+00:00",
+  "checked_at": "2026-12-21T04:41:09.392011+00:00",
   "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
   "sources": [
     {
       "id": "hoang-phap",
       "name": "Chùa Hoằng Pháp",
       "website": "https://chuahoangphap.com.vn/",
-      "checked_at": "2026-12-14T01:24:05.590322+00:00",
-      "last_success": "2026-12-14T01:24:05.590322+00:00",
+      "checked_at": "2026-12-21T04:41:09.392011+00:00",
+      "last_success": "2026-12-21T04:41:09.392011+00:00",
       "error": null,
       "method": "Danh sách Tin mới",
       "detected_feed": "https://chuahoangphap.com.vn/"
@@ -17,8 +17,8 @@
       "id": "6ae63615-b483-4b93-807b-02b4509f7146",
       "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
       "website": "https://www.truclam.ca/vi/blog-feed.xml",
-      "checked_at": "2026-12-14T01:24:05.590322+00:00",
-      "last_success": "2026-12-14T01:24:05.590322+00:00",
+      "checked_at": "2026-12-21T04:41:09.392011+00:00",
+      "last_success": "2026-12-21T04:41:09.392011+00:00",
       "error": null,
       "method": "RSS/Atom",
       "detected_feed": "https://www.truclam.ca/vi/blog-feed.xml"
@@ -26,12 +26,84 @@
   ],
   "items": [
     {
+      "title": "CÔNG TÁC CHUẨN BỊ ĐẠI LỄ HOA ĐĂNG KỶ NIỆM ĐỨC PHẬT A-DI-ĐÀ (PHẦN 2, 2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-cong-tac-chuan-bi-dai-le-hoa-dang-ky-niem-duc-phat-a-di-da-phan-2-2026-8338/",
+      "published_at": "2026-12-20",
+      "id": "b5086afe3778cd33da4cdeb7",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "CÔNG TÁC CHUẨN BỊ ĐẠI LỄ HOA ĐĂNG KỶ NIỆM ĐỨC PHẬT A-DI-ĐÀ (PHẦN 1, 2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-cong-tac-chuan-bi-dai-le-hoa-dang-ky-niem-duc-phat-a-di-da-phan-1-2026-8335/",
+      "published_at": "2026-12-18",
+      "id": "6ba4b8993dad4ee9d33bbcdd",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "Gia đình Phật tử Tịnh Quang và Liên Nghĩa phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP.Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-gia-dinh-phat-tu-tinh-quang-va-lien-nghia-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8333/",
+      "published_at": "2026-12-18",
+      "id": "f3c98c422bf1b90866ecca8a",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "KHAI KHÓA KHÓA TU PHẬT THẤT LẦN THỨ 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-khai-khoa-khoa-tu-phat-that-lan-thu-110-8337/",
+      "published_at": "2026-12-18",
+      "id": "9a79c360b8d664dfdb9eb7cf",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "NHẬP KHÓA KHÓA TU PHẬT THẤT LẦN THỨ 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-nhap-khoa-khoa-tu-phat-that-lan-thu-110-8336/",
+      "published_at": "2026-12-18",
+      "id": "7b506d5f65ac9eac9a213ec7",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "LỄ HẰNG THUẬN | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-le-hang-thuan-chua-hoang-phap-8332/",
+      "published_at": "2026-12-17",
+      "id": "34e8d0a4e8e17619585d317e",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "Chương trình từ thiện “Phương tiện nghĩa tình”.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-chuong-trinh-tu-thien-phuong-tien-nghia-tinh-8330/",
+      "published_at": "2026-12-16",
+      "id": "19038f9290db012fdedb71a3",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "BÀI CẢM NHẬN CHUYẾN THAM QUAN CHÙA TRƯỜNG PHÁP (2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-bai-cam-nhan-chuyen-tham-quan-chua-truong-phap-2026-8331/",
+      "published_at": "2026-12-16",
+      "id": "e75a896b101d498e6cafbf23",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
+      "title": "KHÓA TU NIỆM PHẬT MỘT NGÀY | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-khoa-tu-niem-phat-mot-ngay-chua-hoang-phap-8329/",
+      "published_at": "2026-12-14",
+      "id": "fd6adc4f2d462398fb43eb5f",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+    },
+    {
       "title": "Gia đình Phật tử Nguyên Nghĩa phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP.Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
       "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-gia-dinh-phat-tu-nguyen-nghia-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8328/",
       "published_at": "2026-12-11",
       "id": "38df3f4330d6b2fa4acfc45b",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "CHUYẾN THĂM VÀ THUYẾT PHÁP TẠI CHÙA HOẰNG PHÁP (MELBOURNE, ÚC).",
@@ -39,7 +111,7 @@
       "published_at": "2026-12-09",
       "id": "9899c0924377322b594e8933",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "LỄ SÁM HỐI (30/10 BÍNH NGỌ) | CHÙA HOẰNG PHÁP.",
@@ -47,7 +119,7 @@
       "published_at": "2026-12-09",
       "id": "3d83e23e3fdc6758673a0002",
       "source_id": "hoang-phap",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "ĐẠO TRÀNG MINH CHẤT TRANG NGHIÊM TỔ CHỨC KHÓA TU “NIỆM PHẬT MỘT NGÀY” LẦN THỨ 10 (2026).",
@@ -127,7 +199,7 @@
       "published_at": "2024-06-04",
       "id": "f6bb51760c4a0f27d0575a1c",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "MAGIC IN THE AIR",
@@ -135,7 +207,7 @@
       "published_at": "2024-06-03",
       "id": "1fb2758a9bc52e14151e36ea",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "TÂM THƯ XÂY DỰNG QUÁN ÂM PHẬT ĐÀI",
@@ -143,7 +215,7 @@
       "published_at": "2024-04-25",
       "id": "6107f85bb516f94fd88540e5",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "Thuyết Giảng Trao Đổi",
@@ -151,7 +223,7 @@
       "published_at": "2024-04-25",
       "id": "353d787a7c05ca5cb4f3541a",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "GIỌT MƯA TRÊN LÁ",
@@ -159,7 +231,7 @@
       "published_at": "2024-04-25",
       "id": "91163156d22f6657347fcacf",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     },
     {
       "title": "NỘI QUY KHÓA TU",
@@ -167,7 +239,7 @@
       "published_at": "2024-04-25",
       "id": "681d47802088877e19073137",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-14T01:24:05.590322+00:00"
+      "collected_at": "2026-12-21T04:41:09.392011+00:00"
     }
   ]
 }
