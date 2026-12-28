@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T04:41:09.392011+00:00",
+  "checked_at": "2026-12-28T05:21:08.537425+00:00",
   "schedule": "Thứ Hai hằng tuần, khoảng 07:00 (giờ Việt Nam)",
   "sources": [
     {
       "id": "hoang-phap",
       "name": "Chùa Hoằng Pháp",
       "website": "https://chuahoangphap.com.vn/",
-      "checked_at": "2026-12-21T04:41:09.392011+00:00",
-      "last_success": "2026-12-21T04:41:09.392011+00:00",
+      "checked_at": "2026-12-28T05:21:08.537425+00:00",
+      "last_success": "2026-12-28T05:21:08.537425+00:00",
       "error": null,
       "method": "Danh sách Tin mới",
       "detected_feed": "https://chuahoangphap.com.vn/"
@@ -17,14 +17,110 @@
       "id": "6ae63615-b483-4b93-807b-02b4509f7146",
       "name": "Tu Viện Trúc Lâm - VIỆN PHẬT HỌC EDMONTON",
       "website": "https://www.truclam.ca/vi/blog-feed.xml",
-      "checked_at": "2026-12-21T04:41:09.392011+00:00",
-      "last_success": "2026-12-21T04:41:09.392011+00:00",
+      "checked_at": "2026-12-28T05:21:08.537425+00:00",
+      "last_success": "2026-12-28T05:21:08.537425+00:00",
       "error": null,
       "method": "RSS/Atom",
       "detected_feed": "https://www.truclam.ca/vi/blog-feed.xml"
     }
   ],
   "items": [
+    {
+      "title": "Kết khoá Khoá tu Phật Thất 110",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-ket-khoa-khoa-tu-phat-that-110-8353/",
+      "published_at": "2026-12-28",
+      "id": "6eac01bf5191e9c4cce8c6f0",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Phóng sinh tại bến phà Bình Mỹ | Chùa Hoằng Pháp.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phong-sinh-tai-ben-pha-binh-my-chua-hoang-phap-8352/",
+      "published_at": "2026-12-26",
+      "id": "92bd20187c8016b683740baf",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Phật tử Như Lý, Như Trì và chú Lợi phát tâm cúng dường thực phẩm đến Học viện Phật giáo Việt Nam tại TP.Hồ Chí Minh (cơ sở 2, xã Bình Lợi) và chùa Thanh Tâm.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phat-tu-nhu-ly-nhu-tri-va-chu-loi-phat-tam-cung-duong-thuc-pham-den-hoc-vien-phat-giao-viet-nam-tai-tp-ho-chi-minh-co-so-2-xa-binh-loi-va-chua-thanh-tam-8351/",
+      "published_at": "2026-12-26",
+      "id": "67d4878f0f07e9dbb02adb0f",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "CÔNG TÁC CHUẨN BỊ ĐẠI LỄ HOA ĐĂNG KỶ NIỆM ĐỨC PHẬT A-DI-ĐÀ (PHẦN 3).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-cong-tac-chuan-bi-dai-le-hoa-dang-ky-niem-duc-phat-a-di-da-phan-3-8350/",
+      "published_at": "2026-12-25",
+      "id": "f9a15fde03aba471f764a0ae",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Pháp thoại “Niệm Phật Tín Ngưỡng Và Chuyên Sâu” - TT.Thích Phước Tiến | Khoá tu Phật Thất 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phap-thoai-niem-phat-tin-nguong-va-chuyen-sau-tt-thich-phuoc-tien-khoa-tu-phat-that-110-8348/",
+      "published_at": "2026-12-25",
+      "id": "a8763d8518a8d9e2127d2602",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Trước Giờ G đêm hoa đăng kỷ niệm đức Phật A-Di-Đà.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-truoc-gio-g-dem-hoa-dang-ky-niem-duc-phat-a-di-da-8349/",
+      "published_at": "2026-12-25",
+      "id": "499af39ed8e07b9050d4e4f9",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "TOẢ SÁNG ĐÊM DI ĐÀ NĂM 2026 | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-toa-sang-dem-di-da-nam-2026-chua-hoang-phap-8347/",
+      "published_at": "2026-12-25",
+      "id": "a695528980f7ff2a6fc309fc",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Pháp thoại “Càng Tu Càng Thấy Diệu Thâm” - TT.Thích Trí Huệ | Khoá tu Phật Thất 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phap-thoai-cang-tu-cang-thay-dieu-tham-tt-thich-tri-hue-khoa-tu-phat-that-110-8346/",
+      "published_at": "2026-12-24",
+      "id": "df9a9d524de5071b15a3af42",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "CÔNG TÁC CHUẨN BỊ ĐẠI LỄ HOA ĐĂNG KỶ NIỆM ĐỨC PHẬT A-DI-ĐÀ (PHẦN 3, 2026).",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-cong-tac-chuan-bi-dai-le-hoa-dang-ky-niem-duc-phat-a-di-da-phan-3-2026-8344/",
+      "published_at": "2026-12-23",
+      "id": "1ee076f97791cbe90ec4a8c6",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "LỄ SÁM HỐI (14/11 BÍNH NGỌ) | CHÙA HOẰNG PHÁP.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-le-sam-hoi-1411-binh-ngo-chua-hoang-phap-8343/",
+      "published_at": "2026-12-23",
+      "id": "dde099d79e91013d44aac359",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Pháp thoại “Phật Thất Tinh Tấn” - TT.Thích Pháp Đăng | Khoá tu Phật thất 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phap-thoai-phat-that-tinh-tan-tt-thich-phap-dang-khoa-tu-phat-that-110-8342/",
+      "published_at": "2026-12-22",
+      "id": "d5e344033eabff3d5a053606",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
+    {
+      "title": "Pháp thoại Yêu Thương Chung Một Lối Về - HT.Thích Minh Thành | Khóa Tu Phật Thất 110.",
+      "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-phap-thoai-yeu-thuong-chung-mot-loi-ve-ht-thich-minh-thanh-khoa-tu-phat-that-110-8340/",
+      "published_at": "2026-12-21",
+      "id": "4206b65207601db4ed6b6d14",
+      "source_id": "hoang-phap",
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
+    },
     {
       "title": "CÔNG TÁC CHUẨN BỊ ĐẠI LỄ HOA ĐĂNG KỶ NIỆM ĐỨC PHẬT A-DI-ĐÀ (PHẦN 2, 2026).",
       "url": "https://chuahoangphap.com.vn/tin-tuc/chi-tiet-cong-tac-chuan-bi-dai-le-hoa-dang-ky-niem-duc-phat-a-di-da-phan-2-2026-8338/",
@@ -199,7 +295,7 @@
       "published_at": "2024-06-04",
       "id": "f6bb51760c4a0f27d0575a1c",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     },
     {
       "title": "MAGIC IN THE AIR",
@@ -207,7 +303,7 @@
       "published_at": "2024-06-03",
       "id": "1fb2758a9bc52e14151e36ea",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     },
     {
       "title": "TÂM THƯ XÂY DỰNG QUÁN ÂM PHẬT ĐÀI",
@@ -215,7 +311,7 @@
       "published_at": "2024-04-25",
       "id": "6107f85bb516f94fd88540e5",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     },
     {
       "title": "Thuyết Giảng Trao Đổi",
@@ -223,7 +319,7 @@
       "published_at": "2024-04-25",
       "id": "353d787a7c05ca5cb4f3541a",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     },
     {
       "title": "GIỌT MƯA TRÊN LÁ",
@@ -231,7 +327,7 @@
       "published_at": "2024-04-25",
       "id": "91163156d22f6657347fcacf",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     },
     {
       "title": "NỘI QUY KHÓA TU",
@@ -239,7 +335,7 @@
       "published_at": "2024-04-25",
       "id": "681d47802088877e19073137",
       "source_id": "6ae63615-b483-4b93-807b-02b4509f7146",
-      "collected_at": "2026-12-21T04:41:09.392011+00:00"
+      "collected_at": "2026-12-28T05:21:08.537425+00:00"
     }
   ]
 }
