@@ -1,0 +1,11 @@
+#heart47{width:min(94%,1100px);margin:22px auto;padding:clamp(14px,3vw,32px);box-sizing:border-box;background:linear-gradient(118deg,#faf5e9,#fffdf9 52%,#edf4eb);border:1px solid #dedccc;border-radius:22px;text-align:center;color:#234737}
+#heart47,#heart47 *{font-family:system-ui,"Segoe UI",Arial,sans-serif;letter-spacing:normal;line-height:1.55}
+#heart47 h2{font-size:clamp(21px,3vw,30px);margin:0 0 16px;font-weight:550}
+#heart47 [role]{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+#heart47 button{background:#e2edf2;color:#223f36;border:1px solid transparent;border-radius:16px;padding:10px 14px;min-height:46px;cursor:pointer;font-size:15px}
+#heart47 button:nth-child(2){background:#fae6df}#heart47 button:nth-child(3){background:#f7edcf}#heart47 button:nth-child(4){background:#eee6f6}#heart47 button:nth-child(5){background:#dceede}#heart47 button:nth-child(6){background:#e3ece7}
+#heart47 button:hover{border-color:#937647}#heart47 button[aria-pressed=true]{background:#254c40;color:white}
+#heart47 [aria-live]{margin:18px auto 0;max-width:680px;text-align:left;border-top:1px solid #dedccc}
+#heart47 h3{font-size:21px;margin:16px 0 5px}#heart47 p{margin:0 0 10px;font-size:17px}
+#heart47 a{display:block;padding:10px 0;color:#255642;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:620px){#heart47 [role]{display:grid;grid-template-columns:1fr 1fr}#heart47 button{padding:9px 5px;font-size:14px;height:100%;white-space:normal}}

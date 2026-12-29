@@ -7,7 +7,7 @@ const config = {
 const site='https://tutamhieuhanh.com', triad='/assets/jade-gold-buddhist-triad.webp'
 const labels={kinh:'Kinh',sach:'Sách',video:'Video'}
 const path=r=>'/tac-pham/'+r.id
-const esc=s=>String(s??'').normalize('NFC').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const esc=s=>String(s??'').replace(/([\p{L}\p{M}])[\s\u200B]+(?=[\u0300\u0301\u0303\u0309\u0323\u0302\u0306\u031B])/gu,'$1').normalize('NFC').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 function cover(r){
  if(r.cover_path)return config.supabaseUrl+'/storage/v1/object/public/covers/'+r.cover_path.split('/').map(encodeURIComponent).join('/')
  if(/^https:\/\//i.test(r.cover_url))return r.cover_url
@@ -35,7 +35,7 @@ function page(route,title,desc,content,image=site+triad){
  return response(`<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${name}</title><meta name="description" content="${summary}"><link rel="canonical" href="${site+route}">
 <meta property="og:title" content="${name}"><meta property="og:description" content="${summary}"><meta property="og:type" content="${route.startsWith('/tac-pham/')?'article':'website'}"><meta property="og:url" content="${site+route}"><meta property="og:image" content="${esc(image)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/seo46.css"><script defer src="/share46.js"></script></head><body>
+<link rel="stylesheet" href="/seo47.css"><script defer src="/share46.js"></script></head><body>
 <header><img src="${triad}" width="2048" height="758" alt="Tam Tôn"></header>
 <main><nav><a href="/">Hiểu và Thương</a>　/　<a href="/thu-vien">Mục lục</a></nav>${content}</main></body></html>`)
 }
@@ -71,3 +71,4 @@ export default {async fetch(request,env){
  ${related.length?'<h2>Có thể bạn quan tâm</h2>'+cards(related):''}`,cover(r)||site+triad)
  }catch(e){console.error('V46',e.name);return response('Thư viện đang tải lại. Vui lòng thử lại sau.','text/plain',503)}
 }}
+

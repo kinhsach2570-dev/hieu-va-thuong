@@ -1,15 +1,18 @@
-HIỂU VÀ THƯƠNG • V46 | Bản bổ sung cho V45
-1. Giải nén. Mở https://github.com/kinhsach2570-dev/hieu-va-thuong trên máy tính, chọn main. Đứng ở trang có thư mục dist và tệp wrangler.jsonc.
-2. Add file → Upload files. Kéo cùng lúc thư mục dist, seo46.js và wrangler.jsonc vừa giải nén vào cửa sổ. Không kéo thư mục cha. Không xóa dist cũ.
-3. Kiểm tra đúng 5 đường dẫn trước khi nhấn Commit changes
+HIỂU VÀ THƯƠNG • V47 • Cài trên V46
+1. Giải nén ZIP. Mở https://github.com/kinhsach2570-dev/hieu-va-thuong ở nhánh main, nơi thấy cả dist và wrangler.jsonc.
+2. Add file → Upload files. Kéo thư mục dist và tệp seo46.js cùng lúc. Giữ tên seo46.js vì cấu hình V46 đang gọi tệp này. Đừng xóa thư mục cũ.
+3. Kiểm tra đường dẫn trước khi chọn Commit changes
    seo46.js
-   wrangler.jsonc
    dist/index.html
-   dist/seo46.css
-   dist/share46.js
-4. Cloudflare → Workers & Pages → hieu-va-thuong → Deployments. Đợi bản mới thành công. Dự án cần chạy Worker từ gốc kho với lệnh npx wrangler deploy dùng wrangler.jsonc. Nếu đang triển khai chỉ thư mục dist bằng --assets, đổi lệnh thành npx wrangler deploy và triển khai lại. Giữ dist/sitemap.xml V45 làm nền. Không cần chạy SQL.
-5. Mở https://tutamhieuhanh.com/thu-vien rồi chọn một tác phẩm. Thử Chia sẻ, Mở trang đọc và Xem video. Kiểm tra https://tutamhieuhanh.com/sitemap.xml có /thu-vien và /tac-pham/. Nếu vẫn chỉ có 8 trang, kiểm tra bước 4 và bộ nhớ đệm Cloudflare. Địa chỉ sitemap đã gửi cho Google giữ nguyên.
-6. Thử mở một trang tác phẩm trong URL Inspection. Google quyết định thời điểm thu thập. Ảnh xem trước phụ thuộc nền tảng và khả năng tải ảnh công khai.
-7. Nếu có sự cố, quay lại bản triển khai thành công trước đó trong Cloudflare và hoàn tác commit V46 trước lần triển khai tiếp theo.
-Ghi chú kỹ thuật
-V46 đọc các bản ghi resources mà khóa công khai V45 được phép xem. Kiểm tra quyền đọc ẩn danh của Supabase chỉ cho phép nội dung công khai. Mỗi lượt mở trang mới truy vấn danh mục, phân lô 500 bản ghi. Giữ khóa công khai đồng bộ nếu thay đổi dự án. Không đưa khóa service role vào mã. test46.mjs là kiểm thử với dữ liệu giả, chạy bằng Node 24 tại gốc kho có dist/sitemap.xml nếu cần.
+   dist/heart47.js
+   dist/heart47.css
+   dist/seo47.css
+4. Khi Cloudflare triển khai thành công, nhấn Ctrl + F5 trên trang chủ và https://tutamhieuhanh.com/thu-vien. Thử chọn một cảm xúc, mở tác phẩm, kiểm tra dấu trên tiêu đề và tác giả. Bấm lại cùng cảm xúc để thu gọn. Không cần đổi Sitemap hoặc SQL.
+5. Quản trị → Tuyển tập. Tạo một tuyển tập cho mỗi chủ đề muốn tự chọn. Trong ô Tên đường dẫn, nhập chính xác mã tương ứng bên dưới, chọn bài, sắp xếp, bật công khai rồi lưu. Ba tác phẩm đầu sẽ được ưu tiên. Tuyển tập này cũng xuất hiện như các tuyển tập công khai khác.
+   Tôi đang lo — lo-lang
+   Tôi đang giận — san-gian
+   Tôi nhớ cha mẹ — nho-cha-me
+   Tôi muốn buông bỏ — buong-bo
+   Tôi muốn sống tốt hơn — song-lanh
+   Tôi muốn tìm hiểu Phật pháp — phat-phap
+Nếu chưa tạo tuyển tập, hệ thống dò từ khóa trong tên tác phẩm. Khi không tìm thấy bài phù hợp, mục này dẫn tới hướng dẫn đọc Kinh và thư viện. Lựa chọn tâm trạng chỉ nằm trong bộ nhớ của trang.
