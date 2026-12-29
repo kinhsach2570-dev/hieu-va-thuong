@@ -1,18 +1,9 @@
-HIỂU VÀ THƯƠNG • V47 • Cài trên V46
-1. Giải nén ZIP. Mở https://github.com/kinhsach2570-dev/hieu-va-thuong ở nhánh main, nơi thấy cả dist và wrangler.jsonc.
-2. Add file → Upload files. Kéo thư mục dist và tệp seo46.js cùng lúc. Giữ tên seo46.js vì cấu hình V46 đang gọi tệp này. Đừng xóa thư mục cũ.
-3. Kiểm tra đường dẫn trước khi chọn Commit changes
-   seo46.js
-   dist/index.html
-   dist/heart47.js
-   dist/heart47.css
-   dist/seo47.css
-4. Khi Cloudflare triển khai thành công, nhấn Ctrl + F5 trên trang chủ và https://tutamhieuhanh.com/thu-vien. Thử chọn một cảm xúc, mở tác phẩm, kiểm tra dấu trên tiêu đề và tác giả. Bấm lại cùng cảm xúc để thu gọn. Không cần đổi Sitemap hoặc SQL.
-5. Quản trị → Tuyển tập. Tạo một tuyển tập cho mỗi chủ đề muốn tự chọn. Trong ô Tên đường dẫn, nhập chính xác mã tương ứng bên dưới, chọn bài, sắp xếp, bật công khai rồi lưu. Ba tác phẩm đầu sẽ được ưu tiên. Tuyển tập này cũng xuất hiện như các tuyển tập công khai khác.
-   Tôi đang lo — lo-lang
-   Tôi đang giận — san-gian
-   Tôi nhớ cha mẹ — nho-cha-me
-   Tôi muốn buông bỏ — buong-bo
-   Tôi muốn sống tốt hơn — song-lanh
-   Tôi muốn tìm hiểu Phật pháp — phat-phap
-Nếu chưa tạo tuyển tập, hệ thống dò từ khóa trong tên tác phẩm. Khi không tìm thấy bài phù hợp, mục này dẫn tới hướng dẫn đọc Kinh và thư viện. Lựa chọn tâm trạng chỉ nằm trong bộ nhớ của trang.
+V48 • 365 NGÀY HIỂU VÀ THƯƠNG • Dùng trên V47
+Giải nén rồi mở XEM-THU.html để xem riêng tính năng mới. Dữ liệu thử tách khỏi website. Một số trình duyệt hạn chế lưu và chia sẻ khi mở tệp trên máy.
+1. Mở https://github.com/kinhsach2570-dev/hieu-va-thuong/tree/main/dist
+2. Chọn Add file → Upload files. Mở thư mục dist vừa giải nén trên máy. Kéo đúng ba tệp index.html, journey48.js và journey48.css vào GitHub. Tránh tạo dist/dist. Không xóa các tệp khác.
+3. Chọn Commit changes. Chờ Cloudflare triển khai thành công. Mở https://tutamhieuhanh.com/ rồi nhấn Ctrl + F5. Xem mục dưới Khoảng lặng hôm nay.
+4. Chọn Nhật ký và hành trình của tôi. Mục tiêu 7, 14, 21, 30 hoặc 365 ngày tính tổng ngày đã đánh dấu, không cần liên tiếp. Đổi mục tiêu vẫn giữ tiến độ. Mỗi ngày có một ghi chép. Nhấn Lưu nhật ký trước khi chuyển ngày.
+5. Ảnh PNG có lời thực tập, câu hỏi, ngày và tên miền. Tải ảnh nếu thiết bị không hỗ trợ chia sẻ trực tiếp.
+Chu kỳ 365 ngày bắt đầu từ 01/01/2026 theo giờ Việt Nam, lặp lại sau 365 ngày. Mỗi ngày ghép một trong 20 bài thực tập với một trong 19 câu hỏi. Đây là lời gợi ý tự soạn, không phải trích dẫn kinh văn. Mở lại trang hoặc nhấn Hôm nay sau nửa đêm.
+Nhật ký và mục tiêu lưu tại trình duyệt, dùng chung cho mọi tài khoản trên cùng hồ sơ trình duyệt. Không lưu thông tin nhạy cảm. Không đồng bộ qua điện thoại, máy tính, www và tên miền không www. Sao chép thủ công ghi chép cần giữ trước khi xóa dữ liệu trình duyệt.
