@@ -1,0 +1,14 @@
+#growth49{margin:20px auto;border:1px solid #d5dece;border-radius:20px;background:#fffef9;color:#203e34;font:16px/1.6 system-ui,sans-serif}
+#growth49 summary{cursor:pointer;background:#e8efe3;border-radius:18px;padding:18px;font-weight:650}
+#growth49>div{padding:clamp(12px,3vw,32px)}
+#growth49 select,#growth49 button{width:auto;padding:10px;border:1px solid #bccbbb;border-radius:10px;background:white;color:inherit;font:inherit}
+#growth49 button{background:#265143;color:white;cursor:pointer}
+#growth49 h3{font:600 19px/1.5 system-ui;color:#23483a;margin:24px 0 10px}
+#growth49 .tiles49{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+#growth49 .tiles49 div{padding:14px;border-radius:14px;background:#f2f4ec}
+#growth49 .tiles49 div:nth-child(even){background:#f9f1df}
+#growth49 strong{display:block;font-size:24px}
+#growth49 .chart49{display:flex;gap:5px;overflow:auto;padding:10px 0}
+#growth49 .chart49 div{flex:1 0 52px;display:flex;align-items:center;flex-direction:column;justify-content:end;font-size:14px}
+#growth49 i{width:60%;background:#437762;border-radius:6px 6px 0 0}
+#growth49 .row49{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #e2e5db;overflow-wrap:anywhere}
